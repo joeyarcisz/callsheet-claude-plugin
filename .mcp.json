@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "callsheet": {
+      "type": "http",
+      "url": "https://calltimes.app/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "callsheet",
+  "displayName": "CallSheet: Crew Calls",
+  "version": "1.0.0",
+  "description": "Read your CallSheet call sheets, see who has seen and confirmed the latest version, and send updates to your crew.",
+  "author": {
+    "name": "CallSheet",
+    "url": "https://calltimes.app"
+  },
+  "homepage": "https://calltimes.app",
+  "license": "MIT",
+  "keywords": ["call sheet", "film production", "video production", "crew", "shoot day"]
+}
