@@ -9,8 +9,9 @@ to everyone who needs it after you approve the list.
 ## What it includes
 
 - **The CallSheet connector**, a remote MCP server at `https://calltimes.app/api/mcp`
-  with four tools: list call sheets, read a call sheet, read recipient status, and
-  send a call sheet.
+  with five tools: list call sheets, read a call sheet, read recipient status,
+  preview a send, and send a call sheet. A send runs only with the approval a
+  preview returns, so nobody is emailed before you have seen the list.
 - **The `crew-calls` skill**, which tells Claude how to answer common production
   questions and to read the sheet and confirm every recipient with you before it
   sends anything.
@@ -48,11 +49,13 @@ You can disconnect Claude at any time from your
 
 ## Sending
 
-A send emails real crew and cannot be taken back. Claude is asked to read the
-sheet and name everyone who will receive it before it sends, and every send
-carries the revision Claude read, so a sheet someone changed in the meantime is
-refused rather than sent stale. Sends go through the same delivery checks as
-pressing Send in the CallSheet app.
+A send emails real crew and cannot be taken back. Before it sends, Claude
+previews the send, which emails nobody and returns the name of everyone who will
+receive the sheet, and shows you that list. The send runs only with the approval
+the preview returned. That approval covers exactly those people, that sheet and
+that revision, and it lapses after thirty minutes, so a list or sheet that changed
+since you approved it is refused rather than sent. Sends go through the same
+delivery checks as pressing Send in the CallSheet app.
 
 ## What Claude can and cannot see
 
