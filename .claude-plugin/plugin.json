@@ -1,8 +1,8 @@
 {
   "name": "callsheet-crew-calls",
   "displayName": "CallSheet: Crew Calls",
-  "version": "1.1.0",
-  "description": "Read your CallSheet call sheets, see who has seen and confirmed the latest version, and send updates to your crew.",
+  "version": "1.2.0",
+  "description": "Ask what is shooting, who is called when and who has confirmed, run a night-before check, and send the latest call sheet to your crew after you approve every name.",
   "author": {
     "name": "Joey Arcisz",
     "url": "https://calltimes.app"
@@ -15,5 +15,5 @@
   "supportUrl": "https://calltimes.app/support",
   "documentationUrl": "https://github.com/joeyarcisz/callsheet-claude-plugin#readme",
   "license": "MIT",
-  "keywords": ["call sheet", "film production", "video production", "crew", "shoot day"]
+  "keywords": ["call sheet", "call times", "film production", "video production", "crew", "shoot day", "production management"]
 }
